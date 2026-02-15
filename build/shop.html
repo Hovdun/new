@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>3legant</title>
+		<link rel="stylesheet" href="./css/main.css" />
+		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+	</head>
+
+	<body>
+		<header class="header">
+			<div class="container">
+				<div class="header__items">
+					<div class="header__logo">
+						<a class="logo" href="../index.html">3legant.</a>
+					</div>
+					<nav class="header__nav">
+						<ul class="header__list">
+							<li class="header__list-item"><a href="../index.html">Home</a></li>
+							<li class="header__list-item"><a href="../shop.html">Shop</a></li>
+							<li class="header__list-item"><a href="#">Product</a></li>
+							<li class="header__list-item"><a href="../contact.html">Contact Us</a></li>
+						</ul>
+					</nav>
+
+					<nav class="header__icons">
+						<ul class="header__icons-list">
+							<li class="header__icon">
+								<a href="#">
+									<svg class="header__icon icon--search">
+										<use href="./img/svgsprite/sprite.symbol.svg#search"></use>
+									</svg>
+								</a>
+							</li>
+							<li class="header__icon">
+								<a href="#">
+									<svg class="header__icon icon--user">
+										<use href="./img/svgsprite/sprite.symbol.svg#user"></use>
+									</svg>
+								</a>
+							</li>
+							<li class="header__icon">
+								<a href="#">
+									<svg class="header__icon icon--bag">
+										<use href="./img/svgsprite/sprite.symbol.svg#bag"></use>
+									</svg>
+								</a>
+							</li>
+							<li class="header__icon header__icon-amount">
+								<a href="#">
+									<svg class="header__icon icon--amount">
+										<use href="./img/svgsprite/sprite.symbol.svg#amount"></use>
+									</svg>
+								</a>
+								<div class="icon--amount-info">0</div>
+							</li>
+						</ul>
+					</nav>
+				</div>
+			</div>
+		</header>
+
+		<section class="shop__info">
+			<div class="container">
+				<div class="shop__info-inner">
+					<div class="shop__info-title">
+						Shop Page
+					</div>
+					<div class="shop__info-descr">
+						Let&#8217;s design the place you always imagined.
+					</div>
+				</div>
+			</div>
+		</section>
+		<section class="shop__main">
+			<div class="container">
+				<div class="shop__main-items">
+					<div class="shop__main-filter">
+						<div class="shop__filter-title">
+							<svg class="icon shop__filter-icon">
+								<use href="./img/svgsprite/sprite.symbol.svg#filter"></use>
+							</svg>
+							<div class="shop__filter-title-label">Filter</div>
+						</div>
+						<div class="shop__filter-item">
+							<div class="shop__filter-item-title">CATEGORIES</div>
+							<ul class="shop__filter-item-list shop__category-list">
+								<li class="shop__filter-item-li">
+									<input class="shop__filter-item-checkbox" id="rooms-all" type="checkbox" />
+									<label class="shop__filter-item-label" for="rooms-all">All Rooms</label>
+								</li>
+								<li class="shop__filter-item-li">
+									<input class="shop__filter-item-checkbox" id="living" type="checkbox" />
+									<label class="shop__filter-item-label" for="living">Living Room</label>
+								</li>
+								<li class="shop__filter-item-li">
+									<input class="shop__filter-item-checkbox" id="bedroom" type="checkbox" />
+									<label class="shop__filter-item-label" for="bedroom">Bedroom</label>
+								</li>
+								<li class="shop__filter-item-li">
+									<input class="shop__filter-item-checkbox" id="kitchen" type="checkbox" />
+									<label class="shop__filter-item-label" for="kitchen">Kitchen</label>
+								</li>
+								<li class="shop__filter-item-li">
+									<input class="shop__filter-item-checkbox" id="bathroom" type="checkbox" />
+									<label class="shop__filter-item-label" for="bathroom">Bathroom</label>
+								</li>
+								<li class="shop__filter-item-li">
+									<input class="shop__filter-item-checkbox" id="dinning" type="checkbox" />
+									<label class="shop__filter-item-label" for="dinning">Dinning</label>
+								</li>
+								<li class="shop__filter-item-li">
+									<input class="shop__filter-item-checkbox" id="outdoors" type="checkbox" />
+									<label class="shop__filter-item-label" for="outdoors">Outdoors</label>
+								</li>
+							</ul>
+						</div>
+
+						<div class="shop__filter-item">
+							<div class="shop__filter-item-title">PRICE</div>
+							<ul class="shop__filter-item-list shop__price-list">
+								<li class="shop__filter-item-li">
+									<input class="shop__filter-item-checkbox" id="price-all" type="checkbox" />
+									<label class="shop__filter-item-label" for="price-all">All Price</label>
+								</li>
+								<li class="shop__filter-item-li">
+									<input class="shop__filter-item-checkbox" id="price-1" type="checkbox" />
+									<label class="shop__filter-item-label" for="price-1">
+										$<span class="shop__filter-item-from">0.00</span>
+										&#160;&#8212;
+										<span class="shop__filter-item-to">99.99</span>
+									</label>
+								</li>
+								<li class="shop__filter-item-li">
+									<input class="shop__filter-item-checkbox" id="price-2" type="checkbox" />
+									<label class="shop__filter-item-label" for="price-2">
+										$<span class="shop__filter-item-from">100.00</span>
+										&#160;&#8212;
+										<span class="shop__filter-item-to">199.99</span>
+									</label>
+								</li>
+								<li class="shop__filter-item-li">
+									<input class="shop__filter-item-checkbox" id="price-3" type="checkbox" />
+									<label class="shop__filter-item-label" for="price-3">
+										$<span class="shop__filter-item-from">200.00</span>
+										&#160;&#8212;
+										<span class="shop__filter-item-to">299.99</span>
+									</label>
+								</li>
+								<li class="shop__filter-item-li">
+									<input class="shop__filter-item-checkbox" id="price-4" type="checkbox" />
+									<label class="shop__filter-item-label" for="price-4">
+										$<span class="shop__filter-item-from">300.00</span>
+										&#160;&#8212;
+										<span class="shop__filter-item-to">399.99</span>
+									</label>
+								</li>
+								<li class="shop__filter-item-li">
+									<input class="shop__filter-item-checkbox" id="price-5" type="checkbox" />
+									<label class="shop__filter-item-label" for="price-5"> $<span class="shop__filter-item-from">400.00</span>+ </label>
+								</li>
+							</ul>
+						</div>
+					</div>
+					<div class="shop__main-products"></div>
+				</div>
+			</div>
+		</section>
+		<footer class="footer">
+			<div class="footer__top">
+				<div class="footer__top-title">Join Our Newsletter</div>
+				<div class="footer__top-descr">Sign up&#160;for deals, new products and promotions</div>
+				<form class="footer__top-form">
+					<div class="footer__top-form_inner">
+						<svg class="icon footer__top-mail">
+							<use href="./img/svgsprite/sprite.symbol.svg#mail"></use>
+						</svg>
+						<input type="text" class="footer__top-input" placeholder="Email address" />
+						<button class="footer__top-btn">Signup</button>
+					</div>
+					<div class="footer__top-line"></div>
+				</form>
+			</div>
+			<div class="footer__bottom">
+				<div class="container">
+					<div class="footer__nav">
+						<div class="footer__nav-logo">
+							<a class="logo" href="#">3legant.</a>
+						</div>
+						<ul class="footer__nav-list">
+							<li class="footer__nav-item"><a href="#">Home</a></li>
+							<li class="footer__nav-item"><a href="#">Shop</a></li>
+							<li class="footer__nav-item"><a href="#">Product</a></li>
+							<li class="footer__nav-item"><a href="#">Contact Us</a></li>
+						</ul>
+					</div>
+					<div class="footer__bottom-copyright">
+						<ul class="footer__copyright-list">
+							<li class="footer__copyright-item"><a href="#">Copyright &#169; 2025 3legant. All rights reserved</a></li>
+							<li class="footer__copyright-item"><a href="#">Privacy Policy</a></li>
+							<li class="footer__copyright-item"><a href="#">Terms of&#160;Use</a></li>
+						</ul>
+						<ul class="footer__icons-list">
+							<li class="footer__icons--item">
+								<a href="#">
+									<svg class="icon footer__icon">
+										<use href="./img/svgsprite/sprite.symbol.svg#inst"></use>
+									</svg>
+								</a>
+							</li>
+							<li class="footer__icons--item">
+								<a href="#">
+									<svg class="icon footer__icon">
+										<use href="./img/svgsprite/sprite.symbol.svg#facebook"></use>
+									</svg>
+								</a>
+							</li>
+							<li class="footer__icons--item">
+								<a href="#">
+									<svg class="icon footer__icon">
+										<use href="./img/svgsprite/sprite.symbol.svg#youtube"></use>
+									</svg>
+								</a>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</footer>
+
+		<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+		<script src="./js/index.bundle.js"></script>
+	</body>
+</html>

@@ -1,0 +1,49 @@
+.arrivals{
+  margin-bottom: 50px;
+  &__info{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 50px;
+    &-title{
+      font-size: var(--font-size-h4);
+      line-height: var(--line-height-h4);
+      letter-spacing: var(--letter-spacing-h4);
+      max-width: 150px;
+      font-weight: 500;
+    }
+    &-more{
+      font-family: var(--font-secondary);
+      font-size: 16px;
+      line-height: 28px;
+      letter-spacing: -0.4px;
+      display: flex;
+      align-items: center;
+    }
+  }
+  &__more-link{
+    width: 133px;
+  }
+&__items-swiper{
+  overflow: hidden;
+  width: 100%;
+  position: relative;
+}
+&__items-wrap{
+  display: flex;
+  width: 100%;
+  height: 100%;
+  align-items: center; 
+}
+&__item{
+  flex-shrink: 0;
+}
+&__product{
+  flex-shrink: 0;
+}
+}
+.swiper-scrollbar{
+  width: var(--container-width) !important;
+}
+
+

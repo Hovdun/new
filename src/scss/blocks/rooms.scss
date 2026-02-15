@@ -1,0 +1,63 @@
+.rooms{
+  margin: 50px 0 50px 0;
+  &__info{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+  }
+  &__title{
+    font-size: var(--font-size-h2);
+    line-height: var(--line-height-h2);
+    letter-spacing: var(--letter-spacing-h2);
+    font-weight: 500;
+  }
+  &__descr{
+    color: #6C7275;
+    font-family: var(--font-secondary);
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 30px;
+    
+    & span{
+      color: #343839;
+      font-weight: 500;
+    }
+  }
+  &__item{
+    position: relative;
+    &-info{
+      position: absolute;
+      left: 35px;
+    }
+  }
+  &__item-main{
+    height: 664px;
+    width: 548px;
+    grid-column: 1/2;
+    grid-row: 1/3;
+    & .rooms__item-info{
+      top: 35px;
+    }
+  }
+  &__item-title{
+    font-size: var(--font-size-h5);
+    line-height: var(--line-height-h5);
+    letter-spacing: var(--letter-spacing-h5);
+    margin-bottom: 12px;
+  }
+
+  &__item-secondary{
+    width: 548px;
+    height: 320px;
+    grid-column:2/3;
+    & .rooms__item-info{
+      bottom: 35px;
+    }
+  }
+  &__assortment{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-gap: 25px;
+  }
+}

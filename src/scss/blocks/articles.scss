@@ -1,0 +1,31 @@
+.articles{
+  margin-bottom: 80px;
+  &__top .more__link{
+    width: 125px;
+  }
+  &__top{
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 40px;
+  }
+  &__title{
+    font-size: var(--font-size-h4);
+    line-height: var(--line-height-h4);
+    letter-spacing: var(--letter-spacing-h4);
+    font-weight: 500;
+  }
+  &__items{
+    display: flex;
+    justify-content: space-between;
+  }
+  &__item{
+    &-title{
+      margin: 25px 0 10px 0;
+      font-size: var(--font-size-h7);
+      line-height: var(--line-height-h7);
+      letter-spacing: var(--letter-spacing-h6);
+      font-weight: 500;
+    }
+  }
+}

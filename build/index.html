@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>3legant</title>
+		<link rel="stylesheet" href="./css/main.css" />
+		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+	</head>
+
+	<body>
+		<header class="header">
+			<div class="container">
+				<div class="header__items">
+					<div class="header__logo">
+						<a class="logo" href="../index.html">3legant.</a>
+					</div>
+					<nav class="header__nav">
+						<ul class="header__list">
+							<li class="header__list-item"><a href="../index.html">Home</a></li>
+							<li class="header__list-item"><a href="../shop.html">Shop</a></li>
+							<li class="header__list-item"><a href="#">Product</a></li>
+							<li class="header__list-item"><a href="../contact.html">Contact Us</a></li>
+						</ul>
+					</nav>
+
+					<nav class="header__icons">
+						<ul class="header__icons-list">
+							<li class="header__icon">
+								<a href="#">
+									<svg class="header__icon icon--search">
+										<use href="./img/svgsprite/sprite.symbol.svg#search"></use>
+									</svg>
+								</a>
+							</li>
+							<li class="header__icon">
+								<a href="#">
+									<svg class="header__icon icon--user">
+										<use href="./img/svgsprite/sprite.symbol.svg#user"></use>
+									</svg>
+								</a>
+							</li>
+							<li class="header__icon">
+								<a href="#">
+									<svg class="header__icon icon--bag">
+										<use href="./img/svgsprite/sprite.symbol.svg#bag"></use>
+									</svg>
+								</a>
+							</li>
+							<li class="header__icon header__icon-amount">
+								<a href="#">
+									<svg class="header__icon icon--amount">
+										<use href="./img/svgsprite/sprite.symbol.svg#amount"></use>
+									</svg>
+								</a>
+								<div class="icon--amount-info">0</div>
+							</li>
+						</ul>
+					</nav>
+				</div>
+			</div>
+		</header>
+
+		<!-- Slider main container -->
+		<div class="swiper">
+			<!-- Additional required wrapper -->
+			<div class="swiper-wrapper">
+				<!-- Slides -->
+				<div class="swiper-slide" style="background-image: url('../../img/slide-1.jpg'); background-size: cover; background-position: center;"></div>
+				<div class="swiper-slide" style="background-image: url('../../img/slide-2.jpg'); background-size: cover; background-position: center; "></div>
+				<div class="swiper-slide" style="background-image: url('../../img/slide-3.jpg'); background-size: cover; background-position: center;"></div>
+				&#8230;
+			</div>
+			<!-- If we need pagination -->
+			<div class="swiper-pagination"></div>
+
+			<!-- If we need navigation buttons -->
+			<div class="swiper__btn swiper__btn-prev">
+				<svg class="swiper-arrow btn-prev">
+					<use href="./img/svgsprite/sprite.symbol.svg#arrow-left"></use>
+				</svg>
+			</div>
+			<div class="swiper__btn swiper__btn-next">
+				<svg class="swiper-arrow btn-next">
+					<use href="./img/svgsprite/sprite.symbol.svg#arrow-left"></use>
+				</svg>
+			</div>
+		</div>
+		<section class="rooms">
+			<div class="container">
+				<div class="rooms__info">
+					<h2 class="rooms__title">Simply Unique/ Simply Better.</h2>
+					<div class="rooms__descr"><span>3legant</span> is&#160;a&#160;gift & decorations store based in&#160;HCMC, Vietnam. Est since 2019.</div>
+				</div>
+				<div class="rooms__assortment">
+					<div class="rooms__item rooms__item-main" style="background-image: url('../../img/living-room.jpg'); ">
+						<div class="rooms__item-info">
+							<div class="rooms__item-title">Living Room</div>
+							<div class="more__link">
+								<a href="#" class="more__link-title"
+									>Shop Now
+									<svg class="icon more__link-arrow">
+										<use href="./img/svgsprite/sprite.symbol.svg#shop-arrow"></use>
+									</svg>
+								</a>
+								<div class="more__under-line"></div>
+							</div>
+						</div>
+					</div>
+
+					<div class="rooms__item rooms__item-secondary" style="background-image: url('../../img/bedroom.jpg'); ">
+						<div class="rooms__item-info">
+							<div class="rooms__item-title">Bedroom</div>
+							<div class="more__link">
+								<a href="#" class="more__link-title"
+									>Shop Now
+									<svg class="icon more__link-arrow">
+										<use href="./img/svgsprite/sprite.symbol.svg#shop-arrow"></use>
+									</svg>
+								</a>
+								<div class="more__under-line"></div>
+							</div>
+						</div>
+					</div>
+
+					<div class="rooms__item rooms__item-secondary" style="background-image: url('../../img/kitchen.jpg'); ">
+						<div class="rooms__item-info">
+							<div class="rooms__item-title">Kitchen</div>
+							<div class="more__link">
+								<a href="#" class="more__link-title"
+									>Shop Now
+									<svg class="icon more__link-arrow">
+										<use href="./img/svgsprite/sprite.symbol.svg#shop-arrow"></use>
+									</svg>
+								</a>
+								<div class="more__under-line"></div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+		<section class="arrivals">
+			<div class="container">
+				<div class="arrivals__info">
+					<div class="arrivals__info-title">New Arrivals</div>
+					<div class="more__link arrivals__more-link">
+						<a href="#" class="more__link-title"
+							>More Products
+							<svg class="icon more__link-arrow">
+								<use href="./img/svgsprite/sprite.symbol.svg#shop-arrow"></use>
+							</svg>
+						</a>
+						<div class="more__under-line"></div>
+					</div>
+				</div>
+			</div>
+			<div class="container-right">
+				<div class="arrivals__items-swiper">
+					<div class="arrivals__items-wrap"></div>
+					<div class="swiper-scrollbar"></div>
+				</div>
+			</div>
+		</section>
+		<section class="benefits">
+			<div class="container">
+				<div class="benefits__items">
+					<div class="benefits__item">
+						<svg class="icon benefits__item-img">
+							<use href="./img/svgsprite/sprite.symbol.svg#delivery"></use>
+						</svg>
+						<div class="benefits__item-title">Free Shipping</div>
+						<div class="benefits__item-descr">Order above $200</div>
+					</div>
+					<div class="benefits__item">
+						<svg class="icon benefits__item-img">
+							<use href="./img/svgsprite/sprite.symbol.svg#money-back"></use>
+						</svg>
+						<div class="benefits__item-title">Money-back</div>
+						<div class="benefits__item-descr">30 days guarantee</div>
+					</div>
+					<div class="benefits__item">
+						<svg class="icon benefits__item-img">
+							<use href="./img/svgsprite/sprite.symbol.svg#secure"></use>
+						</svg>
+						<div class="benefits__item-title">Secure Payments</div>
+						<div class="benefits__item-descr">Secured by&#160;Stripe</div>
+					</div>
+					<div class="benefits__item">
+						<svg class="icon benefits__item-img">
+							<use href="./img/svgsprite/sprite.symbol.svg#call"></use>
+						</svg>
+						<div class="benefits__item-title">24/7 Support</div>
+						<div class="benefits__item-descr">Phone and Email support</div>
+					</div>
+				</div>
+			</div>
+		</section>
+		<section class="sales">
+			<div class="container-full">
+				<div class="sales__items">
+					<picture>
+						<source srcset="./img/sales-img.webp 1x, ./img/sales-img@2x.webp 2x" type="image/webp" />
+						<source srcset="./img/sales-img.jpg 1x, ./img/sales-img@2x.jpg 2x" type="image/jpeg" />
+						<img src="./img/sales-img.jpg" class="sales__img" />
+					</picture>
+					<div class="sales__info">
+						<div class="sales__info-sale">SALE UP&#160;TO&#160;35% OFF</div>
+						<div class="sales__info-title">HUNDREDS of New lower prices!</div>
+						<div class="sales__info-descr">It`s more affordable than ever to&#160;give every room in&#160;your home a&#160;stylish makeover</div>
+						<div class="more__link">
+							<a href="#" class="more__link-title"
+								>Shop Now
+								<svg class="icon more__link-arrow">
+									<use href="./img/svgsprite/sprite.symbol.svg#shop-arrow"></use>
+								</svg>
+							</a>
+							<div class="more__under-line"></div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+		<section class="articles">
+			<div class="container">
+				<div class="articles__top">
+					<div class="articles__title">Articles</div>
+					<div class="more__link">
+						<a href="#" class="more__link-title"
+							>More Articles
+							<svg class="icon more__link-arrow">
+								<use href="./img/svgsprite/sprite.symbol.svg#shop-arrow"></use>
+							</svg>
+						</a>
+						<div class="more__under-line"></div>
+					</div>
+				</div>
+				<div class="articles__items">
+					<div class="articles__item">
+						<picture>
+							<source srcset="./img/article-1.webp 1x, ./img/article-1@2x.webp 2x" type="image/webp" />
+							<source srcset="./img/article-1.jpg 1x, ./img/article-1@2x.jpg 2x" type="image/jpeg" />
+							<img src="./img/article-1.jpg" class="articles__item-img" />
+						</picture>
+						<div class="articles__item-title">7 ways to&#160;decor your home</div>
+						<div class="more__link">
+							<a href="#" class="more__link-title"
+								>Read More
+								<svg class="icon more__link-arrow">
+									<use href="./img/svgsprite/sprite.symbol.svg#shop-arrow"></use>
+								</svg>
+							</a>
+							<div class="more__under-line"></div>
+						</div>
+					</div>
+					<div class="articles__item">
+						<picture>
+							<source srcset="./img/article-2.webp 1x, ./img/article-2@2x.webp 2x" type="image/webp" />
+							<source srcset="./img/article-2.jpg 1x, ./img/article-2@2x.jpg 2x" type="image/jpeg" />
+							<img src="./img/article-2.jpg" class="articles__item-img" />
+						</picture>
+						<div class="articles__item-title">Kitchen organization</div>
+						<div class="more__link">
+							<a href="#" class="more__link-title"
+								>Read More
+								<svg class="icon more__link-arrow">
+									<use href="./img/svgsprite/sprite.symbol.svg#shop-arrow"></use>
+								</svg>
+							</a>
+							<div class="more__under-line"></div>
+						</div>
+					</div>
+					<div class="articles__item">
+						<picture>
+							<source srcset="./img/article-3.webp 1x, ./img/article-3@2x.webp 2x" type="image/webp" />
+							<source srcset="./img/article-3.jpg 1x, ./img/article-3@2x.jpg 2x" type="image/jpeg" />
+							<img src="./img/article-3.jpg" class="articles__item-img" />
+						</picture>
+						<div class="articles__item-title">Decor your bedroom</div>
+						<div class="more__link">
+							<a href="#" class="more__link-title"
+								>Read More
+								<svg class="icon more__link-arrow">
+									<use href="./img/svgsprite/sprite.symbol.svg#shop-arrow"></use>
+								</svg>
+							</a>
+							<div class="more__under-line"></div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+		<footer class="footer">
+			<div class="footer__top">
+				<div class="footer__top-title">Join Our Newsletter</div>
+				<div class="footer__top-descr">Sign up&#160;for deals, new products and promotions</div>
+				<form class="footer__top-form">
+					<div class="footer__top-form_inner">
+						<svg class="icon footer__top-mail">
+							<use href="./img/svgsprite/sprite.symbol.svg#mail"></use>
+						</svg>
+						<input type="text" class="footer__top-input" placeholder="Email address" />
+						<button class="footer__top-btn">Signup</button>
+					</div>
+					<div class="footer__top-line"></div>
+				</form>
+			</div>
+			<div class="footer__bottom">
+				<div class="container">
+					<div class="footer__nav">
+						<div class="footer__nav-logo">
+							<a class="logo" href="#">3legant.</a>
+						</div>
+						<ul class="footer__nav-list">
+							<li class="footer__nav-item"><a href="#">Home</a></li>
+							<li class="footer__nav-item"><a href="#">Shop</a></li>
+							<li class="footer__nav-item"><a href="#">Product</a></li>
+							<li class="footer__nav-item"><a href="#">Contact Us</a></li>
+						</ul>
+					</div>
+					<div class="footer__bottom-copyright">
+						<ul class="footer__copyright-list">
+							<li class="footer__copyright-item"><a href="#">Copyright &#169; 2025 3legant. All rights reserved</a></li>
+							<li class="footer__copyright-item"><a href="#">Privacy Policy</a></li>
+							<li class="footer__copyright-item"><a href="#">Terms of&#160;Use</a></li>
+						</ul>
+						<ul class="footer__icons-list">
+							<li class="footer__icons--item">
+								<a href="#">
+									<svg class="icon footer__icon">
+										<use href="./img/svgsprite/sprite.symbol.svg#inst"></use>
+									</svg>
+								</a>
+							</li>
+							<li class="footer__icons--item">
+								<a href="#">
+									<svg class="icon footer__icon">
+										<use href="./img/svgsprite/sprite.symbol.svg#facebook"></use>
+									</svg>
+								</a>
+							</li>
+							<li class="footer__icons--item">
+								<a href="#">
+									<svg class="icon footer__icon">
+										<use href="./img/svgsprite/sprite.symbol.svg#youtube"></use>
+									</svg>
+								</a>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</footer>
+
+		<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+		<script src="./js/index.bundle.js"></script>
+	</body>
+</html>

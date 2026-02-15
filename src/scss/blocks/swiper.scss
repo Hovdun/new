@@ -1,0 +1,44 @@
+.swiper {
+  width: 1120px;
+  height: 520px;
+&__btn {
+  position: absolute;
+  top: 50%;
+  width: 50px; /* Змінюйте розмір */
+  height: 50px;
+  cursor: pointer;
+  opacity: 0.8;
+  z-index: 10;
+  background-color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  &-prev{
+    left: 30px;
+    transform: translateY(-50%);
+  }
+  &-next{
+    right:30px;
+    transform: translateY(-50%) rotateY(-180deg);
+  }
+}
+&-arrow{
+  height: 16px;
+  fill: #141718 ;
+}
+&-pagination-bullet{
+  opacity: 0.8 !important;
+  background-color: white !important;
+}
+&-pagination-bullet-active{
+  background: #fff !important;
+  width: 30px !important;
+  height: 8px !important;
+  border-radius:10px !important;
+}
+&-button-disabled{
+  fill: #6C7275 ;
+  cursor: default;
+
+}
+}

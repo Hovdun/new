@@ -1,0 +1,29 @@
+.benefits{
+  margin-bottom: 50px;
+  &__items{
+    display: flex;
+    justify-content: space-between;
+  }
+  &__item{
+    width: 260px;
+    height: 220px;
+    background-color: #F3F5F7;
+    padding-top: 50px;
+    padding-left: 32px;
+    &-title{
+      font-size: var(--font-size-h7);
+      line-height: var(--line-height-h7);
+      font-weight: 500;
+      margin-bottom: 8px;
+    }
+    &-descr{
+      color: #6C7275;
+      line-height: 24px;
+    }
+    &-img{
+      margin-bottom: 15px;
+      width: 48px;
+      height: 48px;
+    }
+  }
+}

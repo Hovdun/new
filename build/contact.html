@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>3legant</title>
+		<link rel="stylesheet" href="./css/main.css" />
+		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+	</head>
+
+	<body>
+		<header class="header">
+			<div class="container">
+				<div class="header__items">
+					<div class="header__logo">
+						<a class="logo" href="../index.html">3legant.</a>
+					</div>
+					<nav class="header__nav">
+						<ul class="header__list">
+							<li class="header__list-item"><a href="../index.html">Home</a></li>
+							<li class="header__list-item"><a href="../shop.html">Shop</a></li>
+							<li class="header__list-item"><a href="#">Product</a></li>
+							<li class="header__list-item"><a href="../contact.html">Contact Us</a></li>
+						</ul>
+					</nav>
+
+					<nav class="header__icons">
+						<ul class="header__icons-list">
+							<li class="header__icon">
+								<a href="#">
+									<svg class="header__icon icon--search">
+										<use href="./img/svgsprite/sprite.symbol.svg#search"></use>
+									</svg>
+								</a>
+							</li>
+							<li class="header__icon">
+								<a href="#">
+									<svg class="header__icon icon--user">
+										<use href="./img/svgsprite/sprite.symbol.svg#user"></use>
+									</svg>
+								</a>
+							</li>
+							<li class="header__icon">
+								<a href="#">
+									<svg class="header__icon icon--bag">
+										<use href="./img/svgsprite/sprite.symbol.svg#bag"></use>
+									</svg>
+								</a>
+							</li>
+							<li class="header__icon header__icon-amount">
+								<a href="#">
+									<svg class="header__icon icon--amount">
+										<use href="./img/svgsprite/sprite.symbol.svg#amount"></use>
+									</svg>
+								</a>
+								<div class="icon--amount-info">0</div>
+							</li>
+						</ul>
+					</nav>
+				</div>
+			</div>
+		</header>
+
+		<section class="contactInfo">
+			<div class="container">
+				<div class="contactInfo__title">We&#160;believe in&#160;sustainable decor. We&#8217;re passionate about life at&#160;home.</div>
+				<div class="contactInfo__descr">
+					Our features timeless furniture, with natural fabrics, curved lines, plenty of&#160;mirrors and classic design, which can be&#160;incorporated into any decor
+					project. The pieces enchant for their sobriety, to&#160;last for generations, faithful to&#160;the shapes of&#160;each period, with a&#160;touch of&#160;the
+					present
+				</div>
+
+				<div class="contactInfo__about">
+					<picture>
+						<source srcset="./img/about-bg.webp 1x, ./img/about-bg@2x.webp 2x" type="image/webp" />
+						<source srcset="./img/about-bg.jpg 1x, ./img/about-bg@2x.jpg 2x" type="image/jpeg" />
+						<img src="./img/about-bg.jpg" alt="" class="contactInfo__about-img" />
+					</picture>
+					<div class="contactInfo__about--info">
+						<div class="contactInfo__about-title">About Us</div>
+						<div class="contactInfo__about-descr">
+							3legant is&#160;a&#160;gift & decorations store based in&#160;HCMC, Vietnam. Est since 2019. Our customer service is&#160;always prepared to&#160;support
+							you 24/7
+						</div>
+						<div class="more__link">
+							<a href="#" class="more__link-title"
+								>Shop Now
+								<svg class="icon more__link-arrow">
+									<use href="./img/svgsprite/sprite.symbol.svg#shop-arrow"></use>
+								</svg>
+							</a>
+							<div class="more__under-line"></div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+		<div class="contactForm">
+			<div class="container">
+				<div class="contactForm__title">Contact Us</div>
+				<div class="contactForm__contacts">
+					<div class="contactForm__contacts-item">
+						<svg class="icon contactForm__contacts-item-img">
+							<use href="./img/svgsprite/sprite.symbol.svg#address"></use>
+						</svg>
+						<div class="contactForm__contacts-item-title">Address</div>
+						<a href="#" class="contactForm__contacts-item-info"
+							>234 Hai Trieu, Ho&#160;Chi Minh City,<br />
+							Viet Nam</a
+						>
+					</div>
+					<div class="contactForm__contacts-item">
+						<svg class="icon contactForm__contacts-item-img">
+							<use href="./img/svgsprite/sprite.symbol.svg#call"></use>
+						</svg>
+						<div class="contactForm__contacts-item-title">Contact Us</div>
+
+						<a href="tel:+84234567890" class="contactForm__contacts-item-info">+84 234 567 890 </a>
+					</div>
+					<div class="contactForm__contacts-item">
+						<svg class="icon contactForm__contacts-item-img">
+							<use href="./img/svgsprite/sprite.symbol.svg#mail"></use>
+						</svg>
+						<div class="contactForm__contacts-item-title">Email</div>
+						<a href="mailto:hello@3legant.com" class="contactForm__contacts-item-info">hello@3legant.com </a>
+					</div>
+				</div>
+				<div class="contactForm__items">
+					<form action="#" class="contactForm__form">
+						<div class="contactForm__form-item">
+							<label class="contactForm__form-item-label" for="name">Full Name</label>
+							<input class="contactForm__form-item-input" type="text" id="name" placeholder="Your Name" />
+						</div>
+						<div class="contactForm__form-item">
+							<label class="contactForm__form-item-label" for="mail">Email address</label>
+							<input class="contactForm__form-item-input" type="text" id="mail" placeholder="Your Email" />
+						</div>
+						<div class="contactForm__form-item">
+							<label class="contactForm__form-item-label" for="message">Message</label>
+							<textarea class="contactForm__form-item-input contactForm__form-item-textarea " id="message" placeholder="Your message"></textarea>
+						</div>
+						<button class="contactForm__form-btn">Send Message</button>
+					</form>
+					<div class="contactForm__googlemap">
+						<iframe
+							src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1959.675087558061!2d106.69449940323828!3d10.784469319616425!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31752f342bd1c04d%3A0x1347b930f8e65a22!2sEmpress%20Tower!5e0!3m2!1svi!2sua!4v1741277231112!5m2!1svi!2sua"
+							width="600"
+							height="450"
+							style="border:0;"
+							allowfullscreen=""
+							loading="lazy"
+							referrerpolicy="no-referrer-when-downgrade"
+						></iframe>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<footer class="footer">
+			<div class="footer__top">
+				<div class="footer__top-title">Join Our Newsletter</div>
+				<div class="footer__top-descr">Sign up&#160;for deals, new products and promotions</div>
+				<form class="footer__top-form">
+					<div class="footer__top-form_inner">
+						<svg class="icon footer__top-mail">
+							<use href="./img/svgsprite/sprite.symbol.svg#mail"></use>
+						</svg>
+						<input type="text" class="footer__top-input" placeholder="Email address" />
+						<button class="footer__top-btn">Signup</button>
+					</div>
+					<div class="footer__top-line"></div>
+				</form>
+			</div>
+			<div class="footer__bottom">
+				<div class="container">
+					<div class="footer__nav">
+						<div class="footer__nav-logo">
+							<a class="logo" href="#">3legant.</a>
+						</div>
+						<ul class="footer__nav-list">
+							<li class="footer__nav-item"><a href="#">Home</a></li>
+							<li class="footer__nav-item"><a href="#">Shop</a></li>
+							<li class="footer__nav-item"><a href="#">Product</a></li>
+							<li class="footer__nav-item"><a href="#">Contact Us</a></li>
+						</ul>
+					</div>
+					<div class="footer__bottom-copyright">
+						<ul class="footer__copyright-list">
+							<li class="footer__copyright-item"><a href="#">Copyright &#169; 2025 3legant. All rights reserved</a></li>
+							<li class="footer__copyright-item"><a href="#">Privacy Policy</a></li>
+							<li class="footer__copyright-item"><a href="#">Terms of&#160;Use</a></li>
+						</ul>
+						<ul class="footer__icons-list">
+							<li class="footer__icons--item">
+								<a href="#">
+									<svg class="icon footer__icon">
+										<use href="./img/svgsprite/sprite.symbol.svg#inst"></use>
+									</svg>
+								</a>
+							</li>
+							<li class="footer__icons--item">
+								<a href="#">
+									<svg class="icon footer__icon">
+										<use href="./img/svgsprite/sprite.symbol.svg#facebook"></use>
+									</svg>
+								</a>
+							</li>
+							<li class="footer__icons--item">
+								<a href="#">
+									<svg class="icon footer__icon">
+										<use href="./img/svgsprite/sprite.symbol.svg#youtube"></use>
+									</svg>
+								</a>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</footer>
+
+		<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+		<script src="./js/index.bundle.js"></script>
+	</body>
+</html>

@@ -1,0 +1,40 @@
+.sales{
+  margin-bottom: 80px;
+  &__items{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+   }
+   & .container-full{
+    padding: 0;
+   }
+   &__info{
+    background-color: #F3F5F7;
+    display: block;
+    padding-left: 70px;
+    align-content: center;
+    &-sale{
+      color: #377DFF;
+      font-family: var(--font-secondary);
+      font-weight: 700;
+      font-size: 16px;
+      line-height: 16px;
+      margin-bottom: 15px;
+    }
+    &-title{
+      font-size: var(--font-size-h4);
+      line-height: var(--line-height-h4);
+      letter-spacing: var(--letter-spacing-h4);
+      font-weight: 500;
+      margin-bottom: 15px;
+    }
+    &-descr{
+      font-family: var(--font-secondary);
+      font-size: var(--font-size-h7);
+      line-height: 32px;
+      margin-bottom: 24px;
+    }
+   }
+   &__img{
+    width: 100%;
+   }
+}

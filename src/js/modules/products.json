@@ -1,0 +1,133 @@
+ {"arrivals":[
+  {
+    "img":"../img/sofa.jpg",
+    "title": "Loveseat Sofa",
+    "new_price": 199.00,
+    "old_price": 400,
+    "categories": "living room"
+  },
+  {
+    "img":"../img/table-lamp.jpg",
+    "title": "Table Lamp",
+    "new_price": 24.99,
+    "old_price": 50,
+    "categories": "living room"
+  },
+  {
+    "img":"../img/beige-lamp.jpg",
+    "title": "Beige Table Lamp",
+    "new_price": 25.99,
+    "old_price": 52.00,
+    "categories": "living room"
+  },
+  {
+    "img":"../img/bamboo-basket.jpg ",
+    "title": "Bamboo basket",
+    "new_price": 19.99,
+    "old_price": 40.00,
+    "categories": "outdoor"
+  },
+  {
+    "img":"../img/toasted.jpg",
+    "title": "Toasted",
+    "new_price": 99.00,
+    "old_price": 200.00,
+    "categories": "kitchen"
+  },
+  {
+    "img":"../img/chair.jpg",
+    "title": "Chair",
+    "new_price": 79.00,
+    "old_price": 160.00,
+    "categories": "living room"
+  }
+
+],
+
+"products":[
+  {
+    "img":"../img/table-lamp.jpg",
+    "title": "Table Lamp",
+    "price": 24.99,
+    "categories": "living room"
+  },
+  {
+    "img":"../img/beige-lamp.jpg",
+    "title": "Beige Table Lamp",
+    "price": 25.99,
+    "categories": "living room"
+  },
+  {
+    "img":"../img/bamboo-basket.jpg ",
+    "title": "Bamboo basket",
+    "price": 19.99,
+    "categories": "outdoor"
+  },
+  {
+    "img":"../img/toasted.jpg",
+    "title": "Toasted",
+    "price": 99.00,
+    "categories": "kitchen"
+  },
+  {
+    "img":"../img/chair.jpg",
+    "title": "Chair",
+    "price": 79.00,
+    "categories": "living room"
+  },
+  {
+    "img":"../img/luxury-sofa.jpg",
+    "title": "Luxury Sofa",
+    "price": 299.00,
+    "categories": "living room"
+  },
+  {
+    "img":"../img/tray-table.jpg",
+    "title": "Black Tray table",
+    "price": 29.00,
+    "categories": "kitchen"
+  },
+  {
+    "img":"../img/pillow.jpg",
+    "title": "Light Beige Pillow",
+    "price": 9.00,
+    "categories": "living room"
+  },
+  {
+    "img":"../img/lamp.jpg",
+    "title": "Lamp",
+    "price": 39.00,
+    "categories": "dining room"
+  },
+  {
+    "img":"../img/side-table.jpg",
+    "title": "Black Brow Side table",
+    "price": 29.00,
+    "categories": "outdoor"
+  },
+  {
+    "img":"../img/cozy-sofa.jpg",
+    "title": "Cozy Sofa",
+    "price": 149.00,
+    "categories": "dinning"
+  },
+  {
+    "img":"../img/blender.jpg",
+    "title": "Blender",
+    "price": 89.00,
+    "categories": "kitchen"
+  },  
+  {
+    "img":"../img/sleep-chair.jpg",
+    "title": "Sleep-chair",
+    "price": 79.00,
+    "categories": "outdoor"
+  },
+  {
+    "img":"../img/bed.jpg",
+    "title": "Bed",
+    "price": 479.00,
+    "categories": "bedroom"
+  }
+]
+}
